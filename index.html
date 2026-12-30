@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>포레스트펫 (ForestPet) | 작은 생명에게 따뜻한 내일을</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 상단 헤더 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-icon">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 3C11.5 7.2 7 11.8 7 17.5C7 22.5 11 26.5 16 26.5C21 26.5 25 22.5 25 17.5C25 11.8 20.5 7.2 16 3Z" fill="#2d5a43"/>
+          <circle cx="12.2" cy="15.2" r="1.6" fill="#faf9f6"/>
+          <circle cx="16" cy="13.5" r="1.7" fill="#faf9f6"/>
+          <circle cx="19.8" cy="15.2" r="1.6" fill="#faf9f6"/>
+          <path d="M16 17.2C13.8 17.2 12.4 18.8 12.4 20.5C12.4 21.8 13.5 22.6 16 22.6C18.5 22.6 19.6 21.8 19.6 20.5C19.6 18.8 18.2 17.2 16 17.2Z" fill="#faf9f6"/>
+          <path d="M16 26.5V29.5" stroke="#2d5a43" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        </span>
+        <div class="logo-text">
+          <strong>포레스트펫</strong>
+          <small>FORESTPET CARE CENTER</small>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="#stats" class="nav-link">보호현황</a></li>
+          <li><a href="#branches" class="nav-link">전국지부</a></li>
+          <li><a href="#info" class="nav-link">운영정보</a></li>
+          <li><a href="#adoption" class="nav-link">입양동물</a></li>
+          <li><a href="#process" class="nav-link">입양절차</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#news" class="nav-link">활동소식</a></li>
+        </ul>
+        <div class="header-actions mobile-only">
+          <button type="button" class="btn btn-outline open-lookup">식별번호 조회</button>
+          <button type="button" class="btn btn-primary open-consult">24시 상담톡</button>
+        </div>
+      </nav>
+
+      <div class="header-actions desktop-only">
+        <button type="button" class="btn btn-outline open-lookup">식별번호 조회</button>
+        <button type="button" class="btn btn-primary open-consult">24시 상담톡</button>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 슬라이더 -->
+    <section class="hero-wrap">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-slide active" style="--slide-bg: linear-gradient(135deg, #244b37 0%, #447555 100%);">
+          <div class="container hero-content">
+            <span class="hero-badge">안락사 없는 평생 보육 원칙</span>
+            <h1>작은 생명에게<br>따뜻한 내일을 선물합니다</h1>
+            <p>전국 지부 네트워크와 전문 관리사가 함께하는 안심 보육 및 책임 입양 시스템</p>
+            <div class="hero-btns">
+              <a href="#adoption" class="btn btn-accent">입양동물 보기</a>
+              <button type="button" class="btn btn-light-outline open-consult">24시 상담톡 신청</button>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" style="--slide-bg: linear-gradient(135deg, #864725 0%, #c8763e 100%);">
+          <div class="container hero-content">
+            <span class="hero-badge">동물출동 · 드론출동 신속 대응</span>
+            <h1>실종 반려동물 수색,<br>골든타임을 지켜냅니다</h1>
+            <p>열화상 드론과 전문 구조 기동대가 24시간 전국 현장에 출동합니다.</p>
+            <div class="hero-btns">
+              <a href="#branches" class="btn btn-accent">가까운 지부 찾기</a>
+              <button type="button" class="btn btn-light-outline open-consult" data-category="긴급 구조 / 출동 요청">긴급 출동 문의</button>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide" style="--slide-bg: linear-gradient(135deg, #244568 0%, #4a78a0 100%);">
+          <div class="container hero-content">
+            <span class="hero-badge">투명한 개체 이력 공개</span>
+            <h1>식별번호 하나로 확인하는<br>투명한 보육 현황</h1>
+            <p>입소부터 건강검진, 입양 완료까지 모든 과정을 투명하게 관리합니다.</p>
+            <div class="hero-btns">
+              <button type="button" class="btn btn-accent open-lookup">식별번호 조회하기</button>
+              <a href="#process" class="btn btn-light-outline">입양 절차 안내</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevSlide" aria-label="이전 슬라이드">&#10094;</button>
+        <div class="slider-dots" id="sliderDots">
+          <button class="dot active" data-index="0" aria-label="1번 슬라이드"></button>
+          <button class="dot" data-index="1" aria-label="2번 슬라이드"></button>
+          <button class="dot" data-index="2" aria-label="3번 슬라이드"></button>
+        </div>
+        <button class="slider-btn" id="nextSlide" aria-label="다음 슬라이드">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- 핵심 서비스 3종 퀵 카드 -->
+    <section class="quick-cards-section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="quick-card open-consult" data-category="긴급 구조 / 출동 요청" role="button" tabindex="0">
+            <div class="quick-icon">🚑</div>
+            <div>
+              <h3>동물출동</h3>
+              <p>유기·위급 상황 발생 시 전문 구조팀이 안전 장비를 갖추고 신속히 출동합니다.</p>
+            </div>
+          </div>
+          <div class="quick-card open-consult" data-category="드론 실종 수색 문의" role="button" tabindex="0">
+            <div class="quick-icon">🚁</div>
+            <div>
+              <h3>드론출동</h3>
+              <p>열화상 카메라 장착 드론으로 야간 및 산간 지역 실종 동물을 정밀 수색합니다.</p>
+            </div>
+          </div>
+          <div class="quick-card open-consult" data-category="입양 상담" role="button" tabindex="0">
+            <div class="quick-icon">🏥</div>
+            <div>
+              <h3>반려동물 지원센터</h3>
+              <p>기초 검진, 사회화 훈련, 입양 후 사후 케어까지 원스톱 지원합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 보호 현황 카운트업 -->
+    <section class="section stats-section" id="stats">
+      <div class="container">
+        <div class="section-head center-head">
+          <div>
+            <span class="sub-label">CARE STATISTICS</span>
+            <h2>숫자로 보는 안심 보호 현황</h2>
+            <p class="section-desc">투명한 관리와 전국 네트워크로 매일 더 많은 생명을 지키고 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="grid-4 stats-grid">
+          <div class="stat-card">
+            <span class="stat-emoji">🐶</span>
+            <div class="stat-number">
+              <span class="count-num" data-target="1240">0</span><span class="stat-unit">+</span>
+            </div>
+            <p class="stat-label">누적 보호 동물</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-emoji">🏡</span>
+            <div class="stat-number">
+              <span class="count-num" data-target="94">0</span><span class="stat-unit">%</span>
+            </div>
+            <p class="stat-label">책임 입양 성사율</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-emoji">📍</span>
+            <div class="stat-number">
+              <span class="count-num" data-target="10">0</span><span class="stat-unit">곳</span>
+            </div>
+            <p class="stat-label">전국 직영·협력 지부</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-emoji">🕒</span>
+            <div class="stat-number">
+              <span class="count-num" data-target="365">0</span><span class="stat-unit">일</span>
+            </div>
+            <p class="stat-label">연중무휴 24시 케어</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 전국 지부 안내 -->
+    <section class="section bg-soft" id="branches">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="sub-label">NATIONWIDE BRANCHES</span>
+            <h2>전국 지부 안내</h2>
+            <p class="section-desc">지역별 탭 또는 검색으로 가까운 지부를 찾고, 전화번호를 클릭해 바로 복사하세요.</p>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="tab-group" id="regionTabs">
+            <button class="tab-btn active" data-region="전체">전체</button>
+            <button class="tab-btn" data-region="서울">서울</button>
+            <button class="tab-btn" data-region="경기">경기</button>
+            <button class="tab-btn" data-region="인천">인천</button>
+            <button class="tab-btn" data-region="충청">충청</button>
+            <button class="tab-btn" data-region="강원">강원</button>
+            <button class="tab-btn" data-region="경상">경상</button>
+            <button class="tab-btn" data-region="전라">전라</button>
+            <button class="tab-btn" data-region="제주">제주</button>
+          </div>
+          <input type="text" id="branchSearch" class="search-input" placeholder="지부명 또는 주소 검색 (예: 강남, 광명, 부산)">
+        </div>
+
+        <div class="grid-3" id="branchList"></div>
+        <p class="empty-msg hidden" id="branchEmpty">검색 조건에 맞는 지부가 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- 운영 기본정보 6카드 -->
+    <section class="section" id="info">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="sub-label">BASIC INFORMATION</span>
+            <h2>운영 기본정보</h2>
+            <p class="section-desc">투명하고 책임감 있는 보육을 위한 6가지 핵심 운영 기준입니다.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="info-card">
+            <div class="info-num">01</div>
+            <h3>안락사 없는 평생 보호</h3>
+            <p>입소한 모든 동물이 평생 가족을 만날 때까지 쾌적하고 안전한 환경에서 끝까지 보호합니다.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-num">02</div>
+            <h3>1:1 전담 관리사 케어</h3>
+            <p>전문 관리사가 매일 식사, 산책, 위생, 정서 상태를 꼼꼼하게 점검하고 기록합니다.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-num">03</div>
+            <h3>협력 병원 정기 검진</h3>
+            <p>입소 직후 기초 검진과 예방접종을 진행하며 전국 협력 동물병원과 상시 연계합니다.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-num">04</div>
+            <h3>개체 식별번호 투명 공개</h3>
+            <p>모든 보호 동물에게 고유 식별번호를 부여해 누구나 실시간으로 보육 현황을 조회할 수 있습니다.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-num">05</div>
+            <h3>심층 입양 상담 매칭</h3>
+            <p>예비 보호자의 생활 패턴과 환경을 고려해 반려동물과 가장 잘 맞는 가족을 연결합니다.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-num">06</div>
+            <h3>입양 후 사후 관리 지원</h3>
+            <p>입양 이후에도 행동 교정 상담과 적응 가이드를 지속적으로 제공합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 입양동물 (찜하기 + localStorage 연동) -->
+    <section class="section bg-soft" id="adoption">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="sub-label">ADOPTION</span>
+            <h2>새로운 가족을 기다리는 아이들</h2>
+            <p class="section-desc">하트(🤍)로 관심 동물을 찜해두고, 카드를 클릭해 상세 정보를 확인하세요.</p>
+          </div>
+          <div class="tab-group" id="animalTabs">
+            <button class="tab-btn active" data-category="전체">전체</button>
+            <button class="tab-btn" data-category="강아지">강아지</button>
+            <button class="tab-btn" data-category="고양이">고양이</button>
+            <button class="tab-btn" data-category="특수동물">특수동물</button>
+            <button class="tab-btn fav-filter-btn" data-category="찜목록">❤️ 찜한 아이만 보기 (<span id="favCount">0</span>)</button>
+          </div>
+        </div>
+
+        <div class="grid-4" id="adoptionList"></div>
+        <p class="empty-msg hidden" id="adoptionEmpty">찜한 동물이 아직 없습니다. 관심 있는 아이의 하트(🤍) 버튼을 눌러보세요!</p>
+      </div>
+    </section>
+
+    <!-- 4단계 입양 절차 -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head center-head">
+          <div>
+            <span class="sub-label">ADOPTION PROCESS</span>
+            <h2>책임 입양 4단계 절차</h2>
+            <p class="section-desc">반려동물과 보호자 모두가 행복할 수 있도록 체계적인 입양 절차를 거칩니다.</p>
+          </div>
+        </div>
+
+        <div class="grid-4 process-grid">
+          <div class="process-card">
+            <span class="step-badge">STEP 01</span>
+            <div class="process-icon">💬</div>
+            <h3>사전 상담 신청</h3>
+            <p>관심 있는 아이의 식별번호를 확인하고 24시 상담톡 또는 전화로 방문 예약을 신청합니다.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-badge">STEP 02</span>
+            <div class="process-icon">🤝</div>
+            <h3>지부 방문 및 교감</h3>
+            <p>보호 지부에 방문하여 전담 관리사와 함께 아이의 성격·건강 상태를 확인하고 교감합니다.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-badge">STEP 03</span>
+            <div class="process-icon">📝</div>
+            <h3>심층 매칭 · 계약</h3>
+            <p>양육 환경 체크리스트 확인 후 책임 입양 계약서를 작성하고 기초 케어 가이드를 안내받습니다.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-badge">STEP 04</span>
+            <div class="process-icon">🏡</div>
+            <h3>입양 및 사후 관리</h3>
+            <p>가정 적응 기간 동안 전담 매니저의 행동·건강 상담과 협력 병원 검진 혜택을 지원합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 (FAQ 아코디언) -->
+    <section class="section bg-soft" id="faq">
+      <div class="container narrow-container">
+        <div class="section-head center-head">
+          <div>
+            <span class="sub-label">FAQ</span>
+            <h2>자주 묻는 질문</h2>
+            <p class="section-desc">입양과 보육원 이용에 대해 가장 많이 문의하시는 내용을 모았습니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Q1. 입양 전 지부에 미리 방문해서 아이들을 만나볼 수 있나요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                네, 가능합니다. 다만 아이들의 스트레스 최소화와 1:1 맞춤 상담을 위해 24시 상담톡 또는 해당 지부 전화로 사전 방문 예약을 권장하고 있습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Q2. 책임 입양 시 별도의 비용이 발생하나요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                영리 목적의 분양비가 아닌, 기본 건강검진·예방접종·중성화 및 책임 입양을 위한 최소한의 책임비만 안내됩니다. 책임비는 보호소 아이들의 의료 및 사료 지원에 투명하게 사용됩니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Q3. 개체 식별번호는 어디에서 확인하고 조회할 수 있나요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                입양동물 카드 하단에 표시된 고유 번호(예: A2026-1213-01)를 상단 [식별번호 조회] 버튼에 입력하시면 보호 지부, 건강 상태, 입양 가능 여부를 즉시 확인하실 수 있습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Q4. 야간이나 주말에도 긴급 구조·드론 수색 요청이 가능한가요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                네, 연중무휴 24시간 운영됩니다. 실종 직후 골든타임 확보가 중요하므로 상단 [24시 상담톡] 또는 대표번호(1588-0000)로 즉시 연락해 주시면 가장 가까운 출동팀이 배정됩니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Q5. 초보 반려인인데 입양 후 적응이 걱정됩니다. 지원 프로그램이 있나요?</span>
+              <span class="faq-arrow">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                반려동물 지원센터를 통해 배변·분리불안·산책 예절 등 기초 행동 교정 상담을 무료로 지원하며, 협력 동물병원 기초 건강검진 바우처 혜택도 함께 제공합니다.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 활동소식 & 이벤트 2단 -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="sub-label">NEWS &amp; EVENTS</span>
+            <h2>활동소식 · 이벤트</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="board-box">
+            <div class="board-head">
+              <h3>📢 포레스트펫 활동소식</h3>
+            </div>
+            <ul class="board-list" id="newsBoardList"></ul>
+          </div>
+
+          <div class="board-box">
+            <div class="board-head">
+              <h3>🎁 진행중인 이벤트</h3>
+            </div>
+            <ul class="board-list" id="eventBoardList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 앱 홍보 배너 -->
+    <section class="section app-section" id="app">
+      <div class="container">
+        <div class="app-banner">
+          <div>
+            <span class="sub-label app-sub-label">MOBILE APP</span>
+            <h2>포레스트펫 (ForestPet) 공식 앱</h2>
+            <p>입양동물 실시간 알림, 식별번호 간편 조회, 24시 긴급 출동 요청을 스마트폰에서 바로 이용하세요.</p>
+          </div>
+          <div class="app-btns">
+            <button type="button" class="btn btn-accent app-dl-btn" data-store="Google Play">Google Play</button>
+            <button type="button" class="btn btn-light-outline app-dl-btn" data-store="App Store">App Store</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo">
+          <span class="logo-icon">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 3C11.5 7.2 7 11.8 7 17.5C7 22.5 11 26.5 16 26.5C21 26.5 25 22.5 25 17.5C25 11.8 20.5 7.2 16 3Z" fill="#2d5a43"/>
+          <circle cx="12.2" cy="15.2" r="1.6" fill="#faf9f6"/>
+          <circle cx="16" cy="13.5" r="1.7" fill="#faf9f6"/>
+          <circle cx="19.8" cy="15.2" r="1.6" fill="#faf9f6"/>
+          <path d="M16 17.2C13.8 17.2 12.4 18.8 12.4 20.5C12.4 21.8 13.5 22.6 16 22.6C18.5 22.6 19.6 21.8 19.6 20.5C19.6 18.8 18.2 17.2 16 17.2Z" fill="#faf9f6"/>
+          <path d="M16 26.5V29.5" stroke="#2d5a43" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+          </span>
+          <div class="logo-text">
+            <strong>포레스트펫</strong>
+            <small>FORESTPET CARE CENTER</small>
+          </div>
+        </div>
+        <p class="footer-desc">
+          숲처럼 편안한 쉼터와 24시간 긴급 구조·상담 시스템을 통해<br>
+          반려동물과 보호자가 모두 행복한 세상을 만들어갑니다.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>바로가기</h4>
+        <ul>
+          <li><a href="#stats">보호 현황</a></li>
+          <li><a href="#branches">전국 지부 안내</a></li>
+          <li><a href="#adoption">입양동물 보기</a></li>
+          <li><a href="#process">책임 입양 절차</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>대표 상담센터</h4>
+        <p class="footer-phone">1588-0000</p>
+        <p>연중무휴 24시간 긴급 구조 및 입양 상담</p>
+        <p class="copy">&copy; 2026 포레스트펫 (ForestPet). All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 우측 하단 맨 위로 버튼 -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="맨 위로 이동">↑</button>
+
+  <!-- 1. 식별번호 조회 모달 -->
+  <div class="modal-backdrop hidden" id="lookupModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" data-close="lookupModal" aria-label="닫기">&times;</button>
+      <h2 class="modal-title">개체 식별번호 조회</h2>
+      <p class="modal-sub">포레스트펫에서 발급된 식별번호로 현재 보호 상태를 확인하세요.</p>
+
+      <form id="lookupForm">
+        <div class="input-row">
+          <input type="text" id="lookupInput" class="lookup-input" placeholder="예: A2026-1213-01" required>
+          <button type="submit" class="btn btn-primary">조회</button>
+        </div>
+      </form>
+
+      <div class="sample-codes">
+        <span>테스트 번호:</span>
+        <button type="button" class="sample-btn" data-code="A2026-1213-01">A2026-1213-01</button>
+        <button type="button" class="sample-btn" data-code="A2026-1212-01">A2026-1212-01</button>
+        <button type="button" class="sample-btn" data-code="B2026-1210-03">B2026-1210-03</button>
+      </div>
+
+      <div id="lookupResult" class="lookup-result hidden"></div>
+    </div>
+  </div>
+
+  <!-- 2. 24시 상담톡 신청 모달 -->
+  <div class="modal-backdrop hidden" id="consultModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" data-close="consultModal" aria-label="닫기">&times;</button>
+      <h2 class="modal-title">24시 상담톡 신청</h2>
+      <p class="modal-sub">신청 내용을 제출하면 개발자 도구(F12 &rarr; Console)에 전송 데이터가 출력됩니다.</p>
+
+      <form id="consultForm">
+        <div class="form-group">
+          <label for="consultName">성함 *</label>
+          <input type="text" id="consultName" placeholder="홍길동" required>
+        </div>
+        <div class="form-group">
+          <label for="consultPhone">연락처 *</label>
+          <input type="tel" id="consultPhone" placeholder="010-1234-5678" required>
+        </div>
+        <div class="form-group">
+          <label for="consultCategory">상담 유형 *</label>
+          <select id="consultCategory" required>
+            <option value="입양 상담">입양 상담</option>
+            <option value="긴급 구조 / 출동 요청">긴급 구조 / 출동 요청</option>
+            <option value="드론 실종 수색 문의">드론 실종 수색 문의</option>
+            <option value="지부 방문 예약">지부 방문 예약</option>
+            <option value="기타 문의">기타 문의</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="consultMessage">상담 내용 *</label>
+          <textarea id="consultMessage" rows="4" placeholder="궁금하신 내용을 입력해 주세요." required></textarea>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="consultAgree" required>
+          <label for="consultAgree">개인정보 수집 및 상담 활용에 동의합니다.</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">상담 신청하기</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. 입양동물 / 소식 상세 모달 -->
+  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" data-close="detailModal" aria-label="닫기">&times;</button>
+      <div id="detailModalContent"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
